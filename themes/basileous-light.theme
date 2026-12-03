@@ -1,0 +1,86 @@
+# Basileous Light — btop theme
+# https://basileous.com
+
+# Main background, empty for terminal default
+theme[main_bg]="#f8f3f3"
+
+# Main text colour
+theme[main_fg]="#1c1415"
+
+# Title colour for boxes
+theme[title]="#1c1415"
+
+# Highlight colour for keyboard shortcuts
+theme[hi_fg]="#d6234a"
+
+# Background colour of selected item in processes box
+theme[selected_bg]="#f2d0d6"
+
+# Foreground colour of selected item in processes box
+theme[selected_fg]="#000000"
+
+# Colour of inactive/disabled text
+theme[inactive_fg]="#b5a9ab"
+
+# Colour of text appearing on top of graphs, i.e. uptime and current network graph scaling
+theme[graph_text]="#6f6466"
+
+# Background colour of the percentage meters
+theme[meter_bg]="#e5dbdc"
+
+# Misc colours for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]="#7c4ddb"
+
+# Box outline colours
+theme[cpu_box]="#d6234a"
+theme[mem_box]="#3f7d08"
+theme[net_box]="#7c4ddb"
+theme[proc_box]="#1c66cc"
+
+# Box divider line and small boxes line colour
+theme[div_line]="#dcc2c7"
+
+# Temperature graph colours
+theme[temp_start]="#3f7d08"
+theme[temp_mid]="#946500"
+theme[temp_end]="#d6234a"
+
+# CPU graph colours
+theme[cpu_start]="#7c4ddb"
+theme[cpu_mid]="#c2288a"
+theme[cpu_end]="#d6234a"
+
+# Mem/Disk free meter
+theme[free_start]="#3f7d08"
+theme[free_mid]=""
+theme[free_end]="#336806"
+
+# Mem/Disk cached meter
+theme[cached_start]="#1c66cc"
+theme[cached_mid]=""
+theme[cached_end]="#7c4ddb"
+
+# Mem/Disk available meter
+theme[available_start]="#946500"
+theme[available_mid]=""
+theme[available_end]="#b84a0a"
+
+# Mem/Disk used meter
+theme[used_start]="#c2288a"
+theme[used_mid]=""
+theme[used_end]="#d6234a"
+
+# Download graph colours
+theme[download_start]="#087a75"
+theme[download_mid]="#1c66cc"
+theme[download_end]="#7c4ddb"
+
+# Upload graph colours
+theme[upload_start]="#b84a0a"
+theme[upload_mid]="#c2288a"
+theme[upload_end]="#d6234a"
+
+# Process box colour gradient for threads, mem and cpu usage
+theme[process_start]="#3f7d08"
+theme[process_mid]="#946500"
+theme[process_end]="#d6234a"
